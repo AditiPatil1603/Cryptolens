@@ -1,11 +1,11 @@
-# 🔍 CryptoLens — Cryptocurrency Transaction Analytics Platform
+#  CryptoLens — Cryptocurrency Transaction Analytics Platform
 
 A full-stack web application for analyzing cryptocurrency transactions using **MySQL (SQL-core)**, **Node.js/Express**, and **React**.
 Built as a resume-quality portfolio project for Data Analyst roles.
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 cryptolens/
@@ -44,7 +44,7 @@ cryptolens/
 
 ---
 
-## 🗄️ SQL Design — Core of the Project
+##  SQL Design — Core of the Project
 
 The entire analytics layer is powered by **10 SQL Views** in `backend/schema.sql`.
 0
@@ -63,7 +63,7 @@ The entire analytics layer is powered by **10 SQL Views** in `backend/schema.sql
 
 ---
 
-## 🛠️ Prerequisites — What You Need to Install
+##  Prerequisites — What You Need to Install
 
 ### 1. Install Node.js
 - Go to: https://nodejs.org/
@@ -84,7 +84,7 @@ The entire analytics layer is powered by **10 SQL Views** in `backend/schema.sql
 
 ---
 
-## 🚀 Step-by-Step Setup Guide
+##  Step-by-Step Setup Guide
 
 ### STEP 1 — Download/Clone the Project
 
@@ -101,7 +101,7 @@ C:\Users\YourName\Desktop\cryptolens\
 3. Enter your root password
 4. Go to **File → Open SQL Script**
 5. Browse to `cryptolens/backend/schema.sql` and open it
-6. Click the **⚡ (lightning bolt)** button to run it
+6. Click the ** (lightning bolt)** button to run it
 7. You should see `cryptolens` appear in the left panel under Schemas
 
 **Option B — Using Command Prompt / Terminal**
@@ -143,8 +143,8 @@ npm run dev
 
 You should see:
 ```
-✅ MySQL connected successfully
-🚀 CryptoLens Backend running on http://localhost:5000
+ MySQL connected successfully
+ CryptoLens Backend running on http://localhost:5000
 ```
 
 **Keep this terminal window open!**
@@ -175,7 +175,7 @@ Your browser will automatically open: **http://localhost:3000**
 
 ---
 
-## 📊 Features & Pages
+##  Features & Pages
 
 | Page | What You'll See |
 |------|----------------|
@@ -211,7 +211,7 @@ Your browser will automatically open: **http://localhost:3000**
 
 ---
 
-## 💼 Resume Description
+## Resume Description
 
 **CryptoLens — Cryptocurrency Transaction Analytics Platform**
 *Tech Stack: MySQL · Node.js · Express.js · React.js · Recharts*
